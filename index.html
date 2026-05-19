@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Form Validation</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <form id="contactForm">
+
+      <h1>Contact Form</h1>
+
+      <!-- Name -->
+
+      <div class="form-group">
+        <label>Full Name</label>
+
+        <input
+          type="text"
+          id="name"
+          placeholder="Enter your name"
+        >
+
+        <small class="error" id="nameError"></small>
+      </div>
+
+      <!-- Email -->
+
+      <div class="form-group">
+        <label>Email Address</label>
+
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+        >
+
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <!-- Phone -->
+
+      <div class="form-group">
+        <label>Phone Number</label>
+
+        <input
+          type="text"
+          id="phone"
+          placeholder="Enter phone number"
+        >
+
+        <small class="error" id="phoneError"></small>
+      </div>
+
+      <!-- Password -->
+
+      <div class="form-group">
+        <label>Password</label>
+
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter password"
+        >
+
+        <div class="strength-meter">
+          <div id="strengthBar"></div>
+        </div>
+
+        <small class="error" id="passwordError"></small>
+      </div>
+
+      <!-- Submit -->
+
+      <button type="submit">
+        Submit
+      </button>
+
+    </form>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
